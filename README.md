@@ -10,7 +10,7 @@ An index of free, open datasets about the Indian stock market (NSE), each built 
 |---|---|---|---|---|
 | [tietiy/nse-market-holidays](https://github.com/tietiy/nse-market-holidays) | NSE trading holidays, each linked to its NSE circular; Diwali Muhurat session times; special weekend sessions | 2016–2026 (2027 once NSE publishes it) | CSV, JSON, ICS | [NSE holidays 2026](https://tietiy.in/nse-holidays-2026/) |
 | [tietiy/nse-fno-expiry-calendar](https://github.com/tietiy/nse-fno-expiry-calendar) | Every F&O expiry date (Nifty, Bank Nifty, other indices, stocks) since 2016, plus upcoming dates (listed by NSE or computed from the current rule, clearly marked) | Jan 2016 – Dec 2027 | CSV, ICS | [F&O expiry dates](https://tietiy.in/fno-expiry-dates/) |
-| [tietiy/nse-fno-ban-history](https://github.com/tietiy/nse-fno-ban-history) | Every NSE F&O ban: the daily ban list and ban episodes, from NSE's public ban-list files | 2018–2026 | see repository | [F&O ban history](https://tietiy.in/articles/fno-ban-history-most-banned-stocks/) |
+| [tietiy/nse-fno-ban-history](https://github.com/tietiy/nse-fno-ban-history) | Every NSE F&O ban: the daily ban list and ban episodes, from NSE's public ban-list files | 2018–2026 | CSV | [F&O ban history](https://tietiy.in/articles/fno-ban-history-most-banned-stocks/) |
 
 More files (monthly FII/DII net flows, daily bulk and block deal counts, monthly delivery %, study tables) are free to download at [tietiy.in/data](https://tietiy.in/data/).
 
