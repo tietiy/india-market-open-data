@@ -6,85 +6,131 @@
 <title>India Market Open Data (NSE) by tietiy.in</title>
 <meta name="description" content="Free, open Indian stock market (NSE) datasets: F&amp;O ban history since 2018, F&amp;O expiry calendar since 2016, NSE trading holidays with circulars. CSV, JSON, ICS. CC BY 4.0. Compiled by Abhishek Lalwani, tietiy.in.">
 <link rel="canonical" href="https://tietiy.github.io/india-market-open-data/">
+<link rel="alternate" type="application/json" href="catalog.json">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "DataCatalog",
-  "name": "India Market Open Data (NSE)",
-  "description": "Free, open Indian stock market (NSE) datasets compiled by Abhishek Lalwani at tietiy.in: F&O ban history, F&O expiry calendar and NSE trading holidays.",
-  "url": "https://tietiy.github.io/india-market-open-data/",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "creator": {"@type": "Person", "name": "Abhishek Lalwani", "url": "https://tietiy.in/authors/abhishek/"},
-  "publisher": {"@type": "Organization", "name": "tietiy.in", "url": "https://tietiy.in/"},
-  "dataset": [
-    {"@type": "Dataset", "name": "NSE F&O ban history (2018 onwards)",
-     "description": "Every NSE F&O ban from 2018: the daily ban list and ban episodes, compiled from NSE's public ban-list files.",
-     "url": "https://github.com/tietiy/nse-fno-ban-history",
-     "sameAs": ["https://huggingface.co/datasets/tietiy/nse-fno-ban-history", "https://tietiy.in/articles/fno-ban-history-most-banned-stocks/"],
-     "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true,
-     "creator": {"@type": "Person", "name": "Abhishek Lalwani"}},
-    {"@type": "Dataset", "name": "NSE F&O expiry calendar (2016 onwards)",
-     "description": "Every NSE F&O expiry date since 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, stocks) plus upcoming expiries, listed or computed and clearly marked. CSV and ICS.",
-     "url": "https://github.com/tietiy/nse-fno-expiry-calendar",
-     "sameAs": ["https://huggingface.co/datasets/tietiy/nse-fno-expiry-calendar", "https://tietiy.in/fno-expiry-dates/"],
-     "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true,
-     "creator": {"@type": "Person", "name": "Abhishek Lalwani"}},
-    {"@type": "Dataset", "name": "NSE trading holidays with circulars (2016 onwards)",
-     "description": "NSE trading holidays with the NSE circular for each date, Diwali Muhurat session times and a subscribable .ics calendar. CSV, JSON, ICS.",
-     "url": "https://github.com/tietiy/nse-market-holidays",
-     "sameAs": ["https://huggingface.co/datasets/tietiy/nse-market-holidays", "https://tietiy.in/nse-holidays-2027/"],
-     "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": true,
-     "creator": {"@type": "Person", "name": "Abhishek Lalwani"}}
-  ]
+ "@context": "https://schema.org",
+ "@type": "DataCatalog",
+ "name": "India Market Open Data (NSE)",
+ "description": "Free, open Indian stock market (NSE) datasets compiled by Abhishek Lalwani at tietiy.in: F&O ban history, F&O expiry calendar and NSE trading holidays.",
+ "url": "https://tietiy.github.io/india-market-open-data/",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "creator": {
+  "@type": "Person",
+  "name": "Abhishek Lalwani",
+  "url": "https://tietiy.in/authors/abhishek/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "tietiy.in",
+  "url": "https://tietiy.in/"
+ },
+ "dataset": [
+  {
+   "@type": "Dataset",
+   "name": "NSE F&O ban history",
+   "description": "Every stock that the National Stock Exchange of India (NSE) placed in the F&O ban period (open interest above 95% of the market-wide position limit), for every trading session since 1 January 2018, taken from NSE's public daily ban-list files: the daily list, one row per ban spell (episode) and one row per session with the number of stocks in the ban. Updated each NSE trading evening.",
+   "url": "https://tietiy.in/data/open/tietiy-nse-fno-ban/",
+   "sameAs": [
+    "https://github.com/tietiy/nse-fno-ban-history",
+    "https://huggingface.co/datasets/tietiy/nse-fno-ban-history"
+   ],
+   "version": "1.1.0",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "creator": {
+    "@type": "Person",
+    "name": "Abhishek Lalwani",
+    "url": "https://tietiy.in/authors/abhishek/"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "NSE market holidays",
+   "description": "Every NSE trading holiday since 2016, each row linked to the NSE circular that declared it, plus the Diwali Muhurat trading sessions and the special weekend sessions, as CSV, JSON and a subscribable ICS calendar. A new year is added once NSE's holiday circular and BSE's notice agree.",
+   "url": "https://tietiy.in/data/open/tietiy-nse-market-holidays/",
+   "sameAs": [
+    "https://github.com/tietiy/nse-market-holidays",
+    "https://huggingface.co/datasets/tietiy/nse-market-holidays"
+   ],
+   "version": "2.0.0",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "creator": {
+    "@type": "Person",
+    "name": "Abhishek Lalwani",
+    "url": "https://tietiy.in/authors/abhishek/"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "name": "NSE F&O expiry calendar",
+   "description": "Every NSE futures and options expiry date since January 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, Nifty Next 50, other index contracts and stock F&O), one row per underlying per expiry, plus the upcoming expiries: dates NSE has already listed and dates computed from NSE's current rule, clearly marked. CSV and a subscribable ICS calendar.",
+   "url": "https://tietiy.in/data/open/tietiy-nse-fno-expiry/",
+   "sameAs": [
+    "https://github.com/tietiy/nse-fno-expiry-calendar",
+    "https://huggingface.co/datasets/tietiy/nse-fno-expiry-calendar"
+   ],
+   "version": "1.1.0",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "isAccessibleForFree": true,
+   "creator": {
+    "@type": "Person",
+    "name": "Abhishek Lalwani",
+    "url": "https://tietiy.in/authors/abhishek/"
+   }
+  }
+ ]
 }
 </script>
 <style>
   :root { --bg:#f7f8fb; --fg:#14213d; --muted:#4a5568; --card:#ffffff; --line:#dde3ee; --accent:#c98a00; }
   @media (prefers-color-scheme: dark) { :root { --bg:#0f1626; --fg:#e8edf6; --muted:#a8b3c7; --card:#16203a; --line:#2a3655; --accent:#f0b429; } }
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:32px max(16px, env(safe-area-inset-left)); }
+  main { max-width:760px; margin:0 auto; padding:32px 16px; }
   h1 { font-size:1.7rem; line-height:1.25; margin:0 0 8px; }
   .lede { color:var(--muted); margin:0 0 24px; }
   .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; margin:0 0 14px; }
   .card h2 { font-size:1.1rem; margin:0 0 6px; }
   .card p { margin:0 0 8px; }
-  .links a { margin-right:14px; white-space:nowrap; }
+  .links a { margin-right:14px; }
   a { color:inherit; text-decoration-color:var(--accent); text-underline-offset:3px; }
   .note { font-size:.92rem; color:var(--muted); }
-  code { background:var(--line); padding:1px 5px; border-radius:4px; font-size:.9em; }
+  code { background:var(--line); padding:1px 5px; border-radius:4px; font-size:.9em; overflow-wrap:anywhere; }
   footer { margin-top:28px; border-top:1px solid var(--line); padding-top:14px; }
 </style>
 </head>
 <body>
 <main>
   <h1>India Market Open Data (NSE)</h1>
-  <p class="lede">Free, open datasets about the Indian stock market, compiled from NSE's public files by Abhishek Lalwani at <a href="https://tietiy.in/">tietiy.in</a>. CSV, JSON and calendar (ICS) files. Licence: CC BY 4.0.</p>
-
+  <p class="lede">Free, open datasets about the Indian stock market, compiled from NSE's public files by Abhishek Lalwani at <a href="https://tietiy.in/">tietiy.in</a>. CSV, JSON and calendar (ICS) files, each with a data dictionary, a version and a changelog. Licence: CC BY 4.0. Machine-readable list: <a href="catalog.json">catalog.json</a>.</p>
   <section class="card">
-    <h2>NSE F&amp;O ban history, 2018 onwards</h2>
-    <p>Every NSE F&amp;O ban: the daily ban list and ban episodes (how long each stock stayed in the ban period), from NSE's public ban-list files.</p>
-    <p class="links"><a href="https://github.com/tietiy/nse-fno-ban-history">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-fno-ban-history">Hugging Face</a> <a href="https://tietiy.in/fo-ban-list/">Today's F&amp;O ban list on tietiy.in</a></p>
+    <h2>NSE F&amp;O ban history</h2>
+    <p>Every stock NSE put in the F&amp;O ban period, for every session since 1 January 2018.</p>
+    <p class="note">Version 1.1.0 · data till 2026-12-18</p>
+    <p class="links"><a href="https://tietiy.in/data/open/tietiy-nse-fno-ban/">Page, data dictionary and downloads (tietiy.in)</a> <a href="https://github.com/tietiy/nse-fno-ban-history">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-fno-ban-history">Hugging Face</a></p>
+    <p class="note">Cite: <code>Lalwani, Abhishek (tietiy.in). NSE F&amp;O ban history (version 1.1.0) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-fno-ban/. Licence CC BY 4.0. Data: tietiy.in.</code></p>
   </section>
-
   <section class="card">
-    <h2>NSE F&amp;O expiry calendar, 2016 onwards</h2>
-    <p>Every NSE F&amp;O expiry date since 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty and stock futures) plus upcoming expiries. Dates announced by NSE and dates computed from its rules are marked separately.</p>
-    <p class="links"><a href="https://github.com/tietiy/nse-fno-expiry-calendar">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-fno-expiry-calendar">Hugging Face</a> <a href="https://tietiy.in/fno-expiry-dates/">F&amp;O expiry dates on tietiy.in</a></p>
+    <h2>NSE market holidays</h2>
+    <p>NSE trading holidays since 2016 with the NSE circular for each date, Muhurat sessions and a calendar file.</p>
+    <p class="note">Version 2.0.0 · data till 2026-12-25</p>
+    <p class="links"><a href="https://tietiy.in/data/open/tietiy-nse-market-holidays/">Page, data dictionary and downloads (tietiy.in)</a> <a href="https://github.com/tietiy/nse-market-holidays">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-market-holidays">Hugging Face</a></p>
+    <p class="note">Cite: <code>Lalwani, Abhishek (tietiy.in). NSE market holidays (version 2.0.0) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-market-holidays/. Licence CC BY 4.0. Data: tietiy.in.</code></p>
   </section>
-
   <section class="card">
-    <h2>NSE trading holidays, 2016 onwards</h2>
-    <p>NSE trading holidays with the NSE circular for each date, Diwali Muhurat session times, and a calendar you can subscribe to.</p>
-    <p class="links"><a href="https://github.com/tietiy/nse-market-holidays">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-market-holidays">Hugging Face</a> <a href="https://tietiy.in/nse-holidays-2027/">NSE holidays 2027 on tietiy.in</a></p>
+    <h2>NSE F&amp;O expiry calendar</h2>
+    <p>Every NSE F&amp;O expiry date since 2016 plus the upcoming ones, listed or computed and marked.</p>
+    <p class="note">Version 1.1.0 · data till 2026-12-17</p>
+    <p class="links"><a href="https://tietiy.in/data/open/tietiy-nse-fno-expiry/">Page, data dictionary and downloads (tietiy.in)</a> <a href="https://github.com/tietiy/nse-fno-expiry-calendar">GitHub</a> <a href="https://huggingface.co/datasets/tietiy/nse-fno-expiry-calendar">Hugging Face</a></p>
+    <p class="note">Cite: <code>Lalwani, Abhishek (tietiy.in). NSE F&amp;O expiry calendar (version 1.1.0) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-fno-expiry/. Licence CC BY 4.0. Data: tietiy.in.</code></p>
   </section>
-
   <section class="card">
-    <h2>How to cite</h2>
-    <p>Please credit with a link: <code>Data: tietiy.in (Abhishek Lalwani), CC BY 4.0</code>, linking to <a href="https://tietiy.in/data/">tietiy.in/data</a>. Each repository also has a <code>CITATION.cff</code> file.</p>
+    <h2>Required credit</h2>
+    <p>Credit <code>Data: tietiy.in</code> with a link to the dataset's page on tietiy.in (shown on each card). Every CSV row carries a <code>source</code> column and a stable <code>row_id</code>; each repository has <code>CITATION.cff</code>, <code>datapackage.json</code>, <code>SHA256SUMS</code> and <code>CHANGELOG.md</code>.</p>
   </section>
-
   <footer class="note">
-    <p>These are data files, not investment advice. Source data: NSE's public files; check the official NSE circulars for anything you act on. More datasets and daily data pages: <a href="https://tietiy.in/data/">tietiy.in/data</a>. Questions: support@tietiy.in.</p>
+    <p>These are data files, not investment advice. No prices or other NSE market data are redistributed. Source data: NSE's public files; check the official NSE circulars for anything you act on. More: <a href="https://tietiy.in/data/">tietiy.in/data</a>.</p>
   </footer>
 </main>
 </body>
