@@ -152,15 +152,15 @@
    "status": "active",
    "title": "NSE F&O expiry calendar",
    "description": "Every NSE futures and options expiry date since January 2016 (Nifty, Bank Nifty, Fin Nifty, Midcap Nifty, Nifty Next 50, other index contracts and stock F&O), one row per underlying per expiry, plus the upcoming expiries: dates NSE has already listed and dates computed from NSE's current rule, clearly marked. CSV and a subscribable ICS calendar.",
-   "version": "1.1.3",
+   "version": "1.1.4",
    "doi": "10.5281/zenodo.25441130",
-   "data_till": "2026-12-23",
+   "data_till": "2026-12-24",
    "landing": "https://tietiy.in/data/open/tietiy-nse-fno-expiry/",
    "github": "https://github.com/tietiy/nse-fno-expiry-calendar",
    "huggingface": "https://huggingface.co/datasets/tietiy/nse-fno-expiry-calendar",
    "licence": "https://creativecommons.org/licenses/by/4.0/",
    "attribution": "Data: tietiy.in (https://tietiy.in/data/open/tietiy-nse-fno-expiry/)",
-   "cite": "Lalwani, Abhishek (tietiy.in). NSE F&O expiry calendar (version 1.1.3) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-fno-expiry/. https://doi.org/10.5281/zenodo.25441130 Licence CC BY 4.0. Data: tietiy.in.",
+   "cite": "Lalwani, Abhishek (tietiy.in). NSE F&O expiry calendar (version 1.1.4) [data set]. 2026. https://tietiy.in/data/open/tietiy-nse-fno-expiry/. https://doi.org/10.5281/zenodo.25441130 Licence CC BY 4.0. Data: tietiy.in.",
    "files": [
     {
      "name": "expiry_history.csv",
